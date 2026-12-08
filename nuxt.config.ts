@@ -88,7 +88,7 @@ export default defineNuxtConfig({
             "font-src 'self'",
             "media-src 'self'",
             "frame-src https://webforms.pipedrive.com",
-            "connect-src 'self' https://*.pipedrive.com http://localhost:1337 https://strapi.6d.com.sa https://analytics.tiktok.com https://*.tiktok.com",
+            "connect-src 'self' https://*.pipedrive.com http://localhost:1337 https://strapi.6d.com.sa https://analytics.tiktok.com https://*.tiktok.com https://*.tiktokw.us",
           ].join('; '),
         },
       ],
