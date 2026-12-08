@@ -136,7 +136,7 @@ const limitationsItems = computed(() => {
           </p>
           <p class="text-base leading-relaxed">
             Email: contact@burooj.pro<br>
-            Phone: +966 54 836 6111
+            Phone: +966 59 333 3403
           </p>
         </section>
       </div>

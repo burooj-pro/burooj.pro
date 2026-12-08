@@ -25,6 +25,7 @@ watch(locale, applyLocaleDirection)
     </main>
 
     <AppFooter />
+    <WhatsAppButton />
   </div>
 </template>
 

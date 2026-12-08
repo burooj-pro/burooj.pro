@@ -125,7 +125,7 @@ export default defineNuxtConfig({
                 ],
                 contactPoint: {
                   '@type': 'ContactPoint',
-                  telephone: '+966-54-836-6111',
+                  telephone: '+966-59-333-3403',
                   contactType: 'customer service',
                   areaServed: 'SA',
                   availableLanguage: ['Arabic', 'English'],
@@ -138,7 +138,7 @@ export default defineNuxtConfig({
                 description:
                   'Burooj delivers integrated construction, property management, and drone-powered cleaning solutions across Saudi Arabia.',
                 url: 'https://burooj.pro',
-                telephone: '+966-54-836-6111',
+                telephone: '+966-59-333-3403',
                 address: {
                   '@type': 'PostalAddress',
                   addressCountry: 'SA',
